@@ -1,0 +1,6 @@
+[submodule "ios-app"]
+	path = ios-app
+	url = https://github.com/MochaS29/HealthTracker-iOS.git
+[submodule "android-app"]
+	path = android-app
+	url = https://github.com/MochaS29/MLHealthAndroid.git
