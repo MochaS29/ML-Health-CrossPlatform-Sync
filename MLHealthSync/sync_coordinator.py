@@ -17,8 +17,8 @@ import re
 
 class MLHealthSyncCoordinator:
     def __init__(self):
-        self.ios_path = Path("/Users/mocha/Development/iOS-Apps/HealthTracker")
-        self.android_path = Path("/Users/mocha/Development/Android-Apps/MLHealthAndroid")
+        self.ios_path = Path(os.path.dirname(os.path.abspath(__file__))) / ".." / "ios-app"
+        self.android_path = Path(os.path.dirname(os.path.abspath(__file__))) / ".." / "android-app"
         self.sync_config_path = Path("/Users/mocha/Development/CrossPlatform-Sync/MLHealthSync")
         self.sync_config_path.mkdir(parents=True, exist_ok=True)
         
